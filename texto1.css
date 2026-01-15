@@ -1,0 +1,17 @@
+#contenedor p{
+    font-size: 25;
+    color: blue;
+}
+
+#contenedor p:first-child{
+    font-size: 50px;
+    font-weight: 300;
+}
+
+
+
+#contenedor p:nth-child(2){
+   font-style: italic;
+   cursor: pointer;
+}
+
